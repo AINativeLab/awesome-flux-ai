@@ -99,6 +99,7 @@ A curated list of awesome resources, tools, libraries, and applications related 
 - [Flux Image AI Generator - empowered by chatgpt](https://fluximage-ai.com/)
 - [Fast Flux AI Image Generator](https://fastfluxai.org/)
 - [Free Flux AI Image Generator](https://fluxdev.net/)
+- [MartLLM](https://martllm.com/llm-api-pricing) - FLUX 2 API across nine `black-forest-labs/flux-2-*` models with a price quote per call
 
 ## Contribution
 
